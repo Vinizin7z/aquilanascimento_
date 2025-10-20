@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivifiquesaúde | Cuidando do Seu Movimento</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="./images/Logo.png" alt="Logo" width="40" height="40"> 
+                <div class="logo-text">Vivifiquesaúde</div>
+            </div>
+            <div class="header-right">
+                <nav>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#services">Serviços</a></li>
+                        <li><a href="#therapist">Fisioterapeuta</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </nav>
+                <div class="theme-toggle">
+                    <button id="themeToggle" class="theme-btn" aria-label="Alternar modo escuro">
+                        <i class="fas fa-moon"></i>
+                        <i class="fas fa-sun"></i>
+                    </button>
+                </div>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Botão WhatsApp Flutuante para Mobile -->
+    <a href="https://wa.me/5599988134835" class="whatsapp-float" target="_blank" aria-label="Conversar no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Cuidando do Seu Movimento, Restaurando Sua Vida</h1>
+            <p>Na Vivifiquesaúde, oferecemos tratamentos personalizados para recuperação, reabilitação e prevenção de lesões, sempre com foco na sua qualidade de vida.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn">Agende uma Consulta</a>
+                <a href="#services" class="btn btn-accent">Nossos Serviços</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre a Clínica -->
+    <section class="about" id="about">
+        <div class="container about-container">
+            <div class="about-img">
+                <img src="images/clinica.jpg" alt="Clínica de Fisioterapia">
+            </div>
+            <div class="about-content">
+                <h2>Sobre a Vivifiquesaúde</h2>
+                <p>Fundada em 2019, a Vivifiquesaúde nasceu do desejo de oferecer um atendimento humanizado e especializado em reabilitação física. Ao longo dos anos, consolidamos nossa reputação como referência em fisioterapia na região.</p>
+                <p>Nossa missão é proporcionar aos nossos pacientes uma recuperação completa, utilizando técnicas modernas e comprovadas cientificamente, sempre com um atendimento personalizado e acolhedor.</p>
+                <p>Contamos com equipamentos de última geração e uma equipe altamente qualificada para atender desde lesões esportivas até condições neurológicas e ortopédicas complexas.</p>
+                <a href="#contact" class="btn">Entre em Contato</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-bone"></i>
+                    </div>
+                    <h3>Fisioterapia Ortopédica</h3>
+                    <p>Tratamento de fraturas, luxações, tendinites e outras condições musculoesqueléticas com técnicas específicas para cada caso.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>Fisioterapia Esportiva</h3>
+                    <p>Prevenção e tratamento de lesões em atletas amadores e profissionais, com retorno seguro à prática esportiva.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Fisioterapia Neurológica</h3>
+                    <p>Reabilitação para pacientes com AVC, Parkinson, lesões medulares e outras condições neurológicas.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-user-injured"></i>
+                    </div>
+                    <h3>Fisioterapia Traumato-Ortopédica</h3>
+                    <p>Recuperação pós-cirúrgica e tratamento de traumas, com foco na restauração da função muscular e articular.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3>Fisioterapia Pediátrica</h3>
+                    <p>Acompanhamento especializado para crianças com alterações motoras, respiratórias ou neurológicas.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-lungs"></i>
+                    </div>
+                    <h3>Fisioterapia Respiratória</h3>
+                    <p>Tratamento e prevenção de doenças respiratórias como asma, bronquite e sequelas pós-COVID.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fisioterapeuta -->
+    <section class="therapist" id="therapist">
+        <div class="container therapist-container">
+            <div class="therapist-content">
+                <h2>Dra. Aquila Nascimento</h2>
+                <p>Fisioterapeuta responsável pela Vivifiquesaúde, com mais de 6 anos de experiência na área de reabilitação física.</p>
+                <p>Formada pela Universidade Federal de Pedreiras (FAESP) com especialização em Fisioterapia Ortopédica e Esportiva, a Dra. Aquila dedica-se a proporcionar tratamentos personalizados que visam não apenas a recuperação, mas também a prevenção de novas lesões.</p>
+                <div class="qualifications">
+                    <div class="qualification-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Graduação em Fisioterapia - FAESP</span>
+                    </div>
+                    <div class="qualification-item">
+                        <i class="fas fa-certificate"></i>
+                        <span>Especialização em Fisioterapia Ortopédica</span>
+                    </div>
+                    <div class="qualification-item">
+                        <i class="fas fa-certificate"></i>
+                        <span>Especialização em Fisioterapia Esportiva</span>
+                    </div>
+                    <div class="qualification-item">
+                        <i class="fas fa-award"></i>
+                        <span>Mestrado em Ciências da Reabilitação</span>
+                    </div>
+                    <div class="qualification-item">
+                        <i class="fas fa-users"></i>
+                        <span>Atuação Clínica: 6+ anos</span>
+                    </div>
+                </div>
+                <a href="#contact" class="btn">Agendar com a Dra. Aquila</a>
+            </div>
+            <div class="therapist-img">
+                <img src="images/dra-aquila.jpg" alt="Dra. Aquila Nascimento - Fisioterapeuta">
+            </div>
+        </div>
+    </section>
+
+       <!-- Contato -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            
+            <div class="contact-container">
+                <!-- Lado Esquerdo - Informações -->
+                <div class="contact-info">
+                    <p>Estamos prontos para ajudar você a recuperar sua qualidade de vida. Entre em contato para agendar uma avaliação ou tirar suas dúvidas.</p>
+                    
+                    <div class="contact-details">
+                        <!-- Endereço -->
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h3>Endereço</h3>
+                                <p>Rua Genesio Carvalho, 381 - Centro<br>Esperantinópolis - MA, 65750-000</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Telefone -->
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h3>Telefone/WhatsApp</h3>
+                                <p>(99) 98813-4835</p>
+                            </div>
+                        </div>
+                        
+                        <!-- E-mail -->
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3>E-mail</h3>
+                                <p>aquilapricila32@gmail.com.br</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Horário -->
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h3>Horário de Funcionamento</h3>
+                                <p>Segunda a Sexta: 7h às 19h<br>Sábado: 8h às 13h</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Lado Direito - WhatsApp -->
+                <div class="contact-form">
+                    <div class="form-header">
+                        <h3><i class="fab fa-whatsapp"></i> Agende sua Consulta</h3>
+                        <p>Clique no botão abaixo para falar diretamente conosco no WhatsApp e agendar seu horário!</p>
+                    </div>
+                    
+                    <div class="whatsapp-direct-simple">
+                        <a href="https://wa.me/5599988134835?text=Olá! Gostaria de agendar uma consulta na Vivifiquesaúde." 
+                           class="btn btn-whatsapp" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Falar Diretamente no WhatsApp
+                        </a>
+                        
+                        <div class="whatsapp-benefits">
+                            <p><i class="fas fa-check"></i> Atendimento personalizado</p>
+                            <p><i class="fas fa-check"></i> Agendamento rápido e fácil</p>
+                            <p><i class="fas fa-check"></i> Tire todas suas dúvidas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Vivifiquesaúde</h3>
+                    <p>Cuidando do seu movimento, restaurando sua qualidade de vida com excelência e humanização.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/aquilanascimentopilates?rdid=km6idehbaLEpVYR5&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F17YCn8Asd7%2F#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/aquilanascimentopilates/?igsh=MXYzZjJ0eW93c2tjYw%3D%3D#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/5599988134835" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#about">Sobre Nós</a></li>
+                        <li><a href="#services">Serviços</a></li>
+                        <li><a href="#therapist">Fisioterapeuta</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Nossos Serviços</h3>
+                    <ul>
+                        <li><a href="#services">Fisioterapia Ortopédica</a></li>
+                        <li><a href="#services">Fisioterapia Esportiva</a></li>
+                        <li><a href="#services">Fisioterapia Neurológica</a></li>
+                        <li><a href="#services">Fisioterapia Respiratória</a></li>
+                        <li><a href="#services">Fisioterapia Pediátrica</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contato</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Rua Genesio Carvalho, 381 - Centro, MA</li>
+                        <li><i class="fas fa-phone"></i> (99) 98813-4835</li>
+                        <li><i class="fas fa-envelope"></i> aquilapricila32@gmail.com.br</li>
+                        <li><i class="fas fa-clock"></i> Seg-Sex: 7h-19h | Sáb: 8h-13h</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Vivifiquesaúde. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/app.js"></script>
+</body>
+</html>
